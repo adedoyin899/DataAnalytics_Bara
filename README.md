@@ -86,6 +86,6 @@ Oyeniyi Adedoyin Emmanuel
 Pharmacist | UX/Product Designer | Aspiring Data Engineer
 Lagos, Nigeria
 
-I am a University of Lagos Pharmacy graduate with experience in healthcare, pharmaceutical operations, user research, and digital product design. I am currently building practical skills in SQL, data engineering, and analytics, with a particular interest in applying data and technology to healthcare and other real-world problems.
+I am a Pharmacy graduate with experience in healthcare, pharmaceutical operations, user research, and digital product design. I am currently building practical skills in SQL, data engineering, and analytics, with a particular interest in applying data and technology to healthcare and other real-world problems.
 - LinkedIn: (https://www.linkedin.com/in/oyeniyi-adedoyin-3959ba123/)
 - GitHub: https://github.com/adedoyin899
